@@ -241,7 +241,7 @@
 
       <div class="ledger" aria-label="Headline figures">
         <div class="fig"><div class="v">$4.2M<small>/yr</small></div><div class="k">SaaS spend retired at Uber</div></div>
-        <div class="fig"><div class="v">10s → &lt;2s</div><div class="k">P99.99 page load, Uber's agent CRM</div></div>
+        <div class="fig"><div class="v">10s → &lt;2s</div><div class="k">P99 page load, Uber's agent CRM</div></div>
         <div class="fig"><div class="v">5K<small>TPS</small></div><div class="k">Peak payments at Ajio flash sales</div></div>
         <div class="fig"><div class="v">11+<small>yrs</small></div><div class="k">Shipping production systems</div></div>
       </div>
@@ -258,12 +258,13 @@
           <article class="item">
             <div>
               <p class="label where"><span>Uber</span> · Support platform</p>
-              <h3>Retiring ~800 Salesforce seats with an in-house support platform</h3>
-              <p>Support operations ran on roughly 800 Salesforce licenses. I lead the modernization that replaces them with in-house systems for the whole email-to-ticket lifecycle: automated ticket creation, threading, routing and resolution, orchestrated as DAGs, with LLM-powered bots on the first line. A rule-based moderation engine that ops can configure keeps spam out of agent queues.</p>
+              <h3>Retiring ~1,000 Salesforce seats with an in-house support platform</h3>
+              <p>Support operations ran on roughly 1,000 Salesforce licenses. I lead the modernization that replaces them with in-house systems for the whole email-to-ticket lifecycle: automated ticket creation, threading, routing and resolution, orchestrated as DAGs, with LLM-powered bots on the first line. Time to resolution is down 22%. A rule-based moderation engine that ops can configure keeps spam out of agent queues.</p>
             </div>
             <dl class="figs">
               <div><dt>Annual cost reduction</dt><dd>~$4.2M</dd></div>
-              <div><dt>Licenses deprecated</dt><dd>~800</dd></div>
+              <div><dt>Licenses deprecated</dt><dd>~1,000</dd></div>
+              <div><dt>Time to resolution</dt><dd>22% faster</dd></div>
               <div><dt>Spam tickets flagged</dt><dd>22,000+</dd></div>
               <div><dt>Agent time saved</dt><dd>~2 min / ticket</dd></div>
             </dl>
@@ -272,11 +273,11 @@
           <article class="item">
             <div>
               <p class="label where"><span>Uber</span> · Bliss CRM</p>
-              <h3>Taking the agent CRM from 10 seconds to under 2 at P99.99</h3>
-              <p>Bliss is the CRM Uber's support agents work in all day. At P99.99 a page took about ten seconds to load, and agent handling time paid for it. I led the latency work through targeted API decomposition, alongside a re-architecture of the multi-tenant, multi-persona platform and a search overhaul with better relevance and business-rule handling.</p>
+              <h3>Taking the agent CRM from 10 seconds to under 2 at P99</h3>
+              <p>Bliss is the CRM Uber's support agents work in all day. At P99 a page took about ten seconds to load, and agent handling time paid for it. I led the latency work through targeted API decomposition.</p>
             </div>
             <dl class="figs">
-              <div><dt>Page load, P99.99</dt><dd>~10s<span class="arrow">→</span>&lt;2s</dd></div>
+              <div><dt>Page load, P99</dt><dd>~10s<span class="arrow">→</span>&lt;2s</dd></div>
               <div><dt>Improvement</dt><dd>5×+</dd></div>
               <div><dt>Felt as</dt><dd>Lower handling time</dd></div>
             </dl>
@@ -289,11 +290,11 @@
               <p>At Reliance Retail's fashion marketplace I owned the payments path: a highly available, horizontally scalable engine; reinforcement-learning routing that raised the share of payments that succeed; and a PCI-DSS-compliant key-management service fast enough to sit in the hot path, which also cut HSM spend.</p>
             </div>
             <dl class="figs">
-              <div><dt>Transactions</dt><dd>~100K / day</dd></div>
+              <div><dt>Transactions</dt><dd>~1M / day</dd></div>
               <div><dt>Peak throughput</dt><dd>~5K TPS</dd></div>
               <div><dt>Payment success</dt><dd>+15%</dd></div>
               <div><dt>Key service latency</dt><dd>P99 &lt;60 ms</dd></div>
-              <div><dt>HSM savings</dt><dd>~$70K / yr</dd></div>
+              <div><dt>HSM savings</dt><dd>~$140K / yr</dd></div>
             </dl>
           </article>
 
